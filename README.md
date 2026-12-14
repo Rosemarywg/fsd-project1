@@ -13,3 +13,5 @@
 - Vs Code
 
 --
+3. Command Lines
+- Terminal command lines for execution
