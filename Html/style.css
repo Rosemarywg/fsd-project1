@@ -1,0 +1,70 @@
+
+/* ABOUT PAGE BACKGROUND */
+body {
+    background-color: rgb(241, 196, 178);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+header {
+    background-color: rgb(186, 127, 241);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVIGATION LINKS */
+
+nav a:hover {
+    color: rgb(190, 238, 238);
+}
+
+/* SECTIONS */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SECTION HEADINGS */
+h2 {
+    color: rgb(186, 127, 241);
+}
+
+/* ORDERED LISTS */
+ol {
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* TABLE */
+table {
+    border-collapse: collapse;
+    width: 50%;
+    background-color: white;
+}
+
+th {
+    background-color: rgb(186, 127, 241);
+    color: white;
+}
+
+th, td {
+    border: 1px solid purple;
+    padding: 10px;
+    text-align: left;
+}
+
+/* FOOTER */
+footer {
+    background-color: rgb(190, 238, 238);
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}

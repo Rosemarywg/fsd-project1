@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <style>
+        header{
+            background-color: aqua;
+        }
+        strong{
+            background-color: brown;
+        }
+        input{
+            border-width:1px;
+            border-color:  green;
+            border-style: dashed;
+        }
+        .cons {
+            color: brown;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Welcome to my <strong>Website</strong>
+    </header>
+    <ul>
+        <li>Book appointment</li>
+        <li>View our catalogue</li>
+        <li>Learn more about us</li>
+    </ul>
+    <h3>To subscribe to our monthly newsletter, enter your details below:</h3>
+    <form>
+        <div>
+            <label for="First Name">First Name</label>
+            <input type="text">
+        </div>
+        <br>
+
+        <div>
+            <label for="Last Name">Last Name</label>
+            <input type="text">
+        </div>
+        <br>
+        <div>
+            <label for="Email Address">Email Address</label>
+            <input type="email">
+        </div>
+        <br>
+        <div class="cons">
+            <input type="checkbox" name="consent" id="email consent">
+            <label for="e-consent">Subcribe to our monthly newsletter?</label>
+        </div>
+        <br>
+        <div>
+            <label>Gender</label>
+        </div>
+        <div>
+            <input type="radio" name="gender" id="male">
+            <label for="Male">Male</label>
+            <input type="radio" name="gender" id="Female">
+            <label for="Female">Female</label>
+        </div>
+        
+    </form>
+</body>
+</html>
