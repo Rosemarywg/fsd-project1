@@ -4,53 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Website</title>
-    <style>
-        header{
-            background-color: aqua;
-        }
-        strong{
-            background-color: brown;
-        }
-        input{
-            border-width:1px;
-            border-color:  green;
-            border-style: dashed;
-        }
-        .cons {
-            color: brown;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
+    
 </head>
 <body>
     <header>
-        Welcome to my <strong>Website</strong>
+        <h1>Welcome to my <strong>ABC Solutions</strong></h1>
+        <h4>
+        <a href="Homepage">Homepage</a>
+        <a href="About">About</a>
+        <a href="Contact Us">Contact Us</a>
+    </h4>
     </header>
+    
     <ul>
         <li>Book appointment</li>
         <li>View our catalogue</li>
         <li>Learn more about us</li>
     </ul>
-    <h3>To subscribe to our monthly newsletter, enter your details below:</h3>
+    <p><strong>To subscribe to our monthly newsletter, enter your details below:</strong></p>
+    
     <form>
         <div>
             <label for="First Name">First Name</label>
-            <input type="text">
+            <input type="text" placeholder="Enter your First name" required>
         </div>
         <br>
 
         <div>
             <label for="Last Name">Last Name</label>
-            <input type="text">
+            <input type="text" placeholder="Enter your last name" required>
         </div>
         <br>
         <div>
             <label for="Email Address">Email Address</label>
-            <input type="email">
+            <input type="email" placeholder="Enter your email" required>
         </div>
         <br>
         <div class="cons">
-            <input type="checkbox" name="consent" id="email consent">
-            <label for="e-consent">Subcribe to our monthly newsletter?</label>
+            <input type="checkbox" name="consent" id="email consent" required>
+            <label for="e-consent">Subcribe to our monthly newsletter</label>
         </div>
         <br>
         <div>
@@ -62,7 +55,9 @@
             <input type="radio" name="gender" id="Female">
             <label for="Female">Female</label>
         </div>
-        
+        <div>
+            <button type="submit">Submit</button>
+        </div>
     </form>
 </body>
 </html>
